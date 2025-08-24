@@ -1,0 +1,27 @@
+
+📊 End-to-End Excel Project: Budget vs. Actual Tracker
+
+1. Data Preparation:
+   - Collected expense categories with Planned Budget and Actual Spend.
+   - Calculated Variance and Variance %. 
+
+2. Data Cleaning & Formatting:
+   - Removed duplicates, formatted currency and percentages.
+   - Conditional formatting applied (overspend red, underspend green).
+
+3. Analysis & Insights:
+   - Overall overspend: ₹2200 (+3.1%).
+   - Major overspending in Salaries (+₹1000) and Travel (+₹500).
+   - Savings in Utilities (-₹200) and Training (-₹300).
+
+4. Dashboard & Visualization:
+   - KPIs: Total Planned vs Actual, Variance.
+   - Bar Chart: Planned vs Actual Spend by Category.
+   - Pie Chart: Actual Spend Distribution.
+   - Conditional formatting highlights overspend vs savings.
+
+5. Business Insights:
+   - Company overspent by ₹2200 this quarter.
+   - Recommend reviewing HR (Salaries) and Travel policies.
+   - Positive cost control in Utilities and Training.
+    
